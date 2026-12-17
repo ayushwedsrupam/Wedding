@@ -328,6 +328,14 @@ html.started #mus { opacity: .94; pointer-events: auto; }
 
 /* welcome extras */
 .welcome-grid .wide { grid-column: 1 / -1; }
+.mat-gp { margin-bottom: 8px; }
+.mat-grid { display: grid; grid-template-columns: 1fr; gap: 22px; margin-top: 22px; }
+.mat { padding-top: 16px; border-top: 1px solid var(--paper-accent); }
+.mat-couple { font-family: var(--f-display); font-weight: 600; font-size: 18px; letter-spacing: .05em; color: var(--paper-ink); line-height: 1.4; }
+.mat-couple i { font-family: var(--f-script); font-style: normal; color: var(--crimson); font-size: 1.15em; padding: 0 .2em; }
+.mat-kids { margin-top: 6px; font-family: var(--f-body); font-size: 19px; color: var(--paper-ink); line-height: 1.4; }
+.mat-kids em { display: block; font-family: var(--f-display); font-style: normal; font-size: 10px; letter-spacing: .28em; text-transform: uppercase; color: var(--paper-accent); margin-bottom: 2px; }
+@media (min-width: 620px) { .mat-grid { grid-template-columns: repeat(2, 1fr); gap: 26px 32px; } }
 .darshan { list-style: none; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px 14px; }
 .darshan li { font-family: var(--f-display); font-weight: 500; font-size: 17px; letter-spacing: .05em; line-height: 1.35; color: var(--paper-ink); }
 .darshan li::before { content: ""; display: block; width: 7px; height: 7px; margin: 0 auto 9px; transform: rotate(45deg); background: var(--paper-accent); box-shadow: 0 0 0 3px var(--paper), 0 0 0 4px var(--paper-accent); }
@@ -335,7 +343,7 @@ html.started #mus { opacity: .94; pointer-events: auto; }
 .pets { gap: 12px; }
 .pets .kid { padding: 14px 24px 12px; font-size: 22px; }
 @media (min-width: 620px) { .darshan { grid-template-columns: repeat(3, 1fr); } }
-@media (min-width: 860px) { .darshan { grid-template-columns: repeat(4, 1fr); } .w-main { grid-row: span 2; } }
+@media (min-width: 860px) { .darshan { grid-template-columns: repeat(4, 1fr); } .w-main { grid-row: 1 / span 2; grid-column: 1; } .w-bal { grid-row: 1; grid-column: 2; } .w-pets { grid-row: 2; grid-column: 2; } .mat-card { grid-row: 3; } .darshan-card { grid-row: 4; } }
 </style>
 <script>document.documentElement.classList.add("js-gate","locked");setTimeout(function(){if(!window.__entryReady){var c=document.documentElement.classList;c.remove("js-gate","locked");c.add("entered");}},7000);</script>
 
@@ -631,20 +639,32 @@ html.started #mus { opacity: .94; pointer-events: auto; }
           <li><span>Siddharth Khichi</span> <i>&amp;</i> <span>Garima Singh</span></li>
           <li><span>Lohith Kumar D.H.</span> <i>&amp;</i> <span>Harshita Singh</span></li>
           <li><span>Vignesh</span> <i>&amp;</i> <span>Ankita</span></li>
-          <li><span>Atin Singh</span></li>
+          <li><span>Atin Singh Khichi</span></li>
         </ul>
       </article>
-      <article class="paper rv" style="--d:.1s">
+      <article class="paper rv wide mat-card" style="--d:.04s">
+        <p class="h3">The Maternal Family</p>
+        <p class="sub">With love from Ayush's mother's side</p>
+        <p class="fam-rel">Maternal Grandparents</p>
+        <p class="fam-people mat-gp">Shri Ramesh Prasad Singh<br>&amp; Late Smt. Phool Kumari Devi</p>
+        <div class="mat-grid">
+          <div class="mat"><p class="mat-couple">Santosh Mall <i>&amp;</i> Shobha Mall</p><p class="mat-kids"><em>Son</em> Shreyash Mall</p></div>
+          <div class="mat"><p class="mat-couple">Pankaj Singh <i>&amp;</i> Dr. Abha Singh</p><p class="mat-kids"><em>Son</em> Shaurya Pratap Singh</p></div>
+          <div class="mat"><p class="mat-couple">Sandeep Singh <i>&amp;</i> Pratibha Singh</p><p class="mat-kids"><em>Daughters</em> Aahna Singh &amp; Anika Singh</p></div>
+          <div class="mat"><p class="mat-couple">Brijesh Kumar Singh <i>&amp;</i> Sumedha Singh</p><p class="mat-kids"><em>Daughter</em> Ananya Singh</p></div>
+        </div>
+      </article>
+      <article class="paper rv w-bal" style="--d:.1s">
         <p class="h3">Bal Agrah</p>
         <p class="sub">The little ones' request</p>
-        <div class="kids"><span class="kid">Anvay</span><span class="kid">Shashank</span></div>
+        <div class="kids"><span class="kid">Anvay</span><span class="kid">Shashank</span><span class="kid">Anika</span></div>
       </article>
-      <article class="paper rv" style="--d:.16s">
+      <article class="paper rv w-pets" style="--d:.16s">
         <p class="h3">The Furry Family</p>
         <p class="sub">Little paws, big love</p>
         <div class="kids pets"><span class="kid">Gucci<small>Dog</small></span><span class="kid">Jin<small>Cat</small></span><span class="kid">Jian<small>Cat</small></span></div>
       </article>
-      <article class="paper rv wide" style="--d:.06s">
+      <article class="paper rv wide darshan-card" style="--d:.06s">
         <p class="h3">Darshan Abhilashi</p>
         <p class="sub">Eagerly awaiting your presence</p>
         <ul class="darshan">
